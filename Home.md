@@ -11,6 +11,8 @@ Realizzare un client IRC utilizzando socket TCP (SOCK_STREAM) [1] che implementa
 * WHOIS
 * tutti quelli che vuoi [2]
 
+Si consiglia di prendere confidenza con il protocollo IRC utilizzando telnet.
+
 Dopo avere implementato il client sviluppare un sistema che permetta all'utente di interagire con il protocollo (in maniera umana!) quindi un'interfaccia utente al server e ai canali.
 Un esempio di ciò (suddividisione per processi) può essere il processo Client che tramite shared memory (o un altro IPC) condivide struct (pacchetto messaggio) con altri processi di diversa natura: testo e/o comandi che verranno eseguiti su shell locale, quindi un agevolazione potrebbe essere quella di 'flaggare' la struct e metterla in un array: il processo visualizzatore visualizza solo se il messaggio è flaggato come text ed elimina lo stesso; il processo executer esegue su shell i messaggi (comandi) flaggati come exec.
 Uno scenario di utilizzo di questo sistema è:
@@ -39,13 +41,8 @@ Voglio un c
 
 
 
-
-
-
-
-
-____________________________________
 _Referenze_
 
-1: pagina 620, beginning linux programming 4 ed
-2: https://it.wikibooks.org/wiki/IRC/Comandi
+[1]: pagina 620, beginning linux programming 4 ed
+
+[2]: https://it.wikibooks.org/wiki/IRC/Comandi
