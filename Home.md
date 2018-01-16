@@ -21,8 +21,7 @@ Uno scenario di utilizzo di questo sistema è:
 
 Dovrà essere consegnato il codice costruendo header (*.h) e implementazioni (*.c) pubblicando le varie versioni di lavoro sul proprio profilo github.
 
-Intenzione di questo lab è dimostrare di avere piena consapevolezza degli strumenti appresi durante il corso di OS cercando l'ottimizzazione e il ragionamento, dovrà essere consegnato anche un readme che descrive feature dei sistemi di processi sviluppati
-
+Intenzione di questo lab è dimostrare di avere piena consapevolezza degli strumenti appresi durante il corso di OS cercando l'ottimizzazione e il ragionamento, dovrà essere consegnato anche un readme che descrive feature dei sistemi di processi sviluppati ed eventuali problemi riscontrati e descrizione delle risoluzioni.
 
 
 ### Partecipanti in Solitaria
@@ -31,7 +30,9 @@ Sviluppare versione base:
 
 ### Partecipanti in Team
 Sviluppare versione avanzata:
-- come sopra, ma con executer che prevede un file di configurazione, che leggerà all'avvio, nel quale sono schedulati su base temporale dei task (come ad esempio 'ogni giorno inviami il tuo ip'), quando questi vengono eseguiti
+- come sopra, ma con executer (con opzione deamon) che prevede un file di configurazione, che leggerà all'avvio, nel quale sono schedulati su base temporale dei task (come ad esempio 'ogni giorno inviami il tuo ip').
+Il file di configurazione verrà editato utilizzando invece il processo visualizzatore, il quale, quando finisce di scrivere il nuovo config invia SIGUSR1 al processo executer che così può essere avvisato dei cambi e quindi schedulare i job con le nuove preferenze
+- sconti dell'implementazione sopra verranno concessi se si propone lo sviluppo di una GUI 'vera' utilizzando librerie grafiche come GTK, QT, ncurses 
 
 
 
