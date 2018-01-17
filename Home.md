@@ -35,6 +35,10 @@ Il file di configurazione verrà editato utilizzando invece il processo visualiz
 - sconti dell'implementazione sopra verranno concessi se si propone lo sviluppo di una GUI 'vera' utilizzando librerie grafiche come GTK, QT, ncurses 
 
 
+### Studenti iscritti:
+* Davide Grimaldi [https://github.com/Ishikawa7]
+
+
 
 
   
