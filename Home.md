@@ -36,7 +36,7 @@ Il file di configurazione verrà editato utilizzando invece il processo visualiz
 
 
 ### Studenti iscritti:
-* [Davide Grimaldi] (https://github.com/Ishikawa7) ~ solitaria
+* [Davide Grimaldi](https://github.com/Ishikawa7) ~ solitaria
 * [Gabriele Costanzo](https://github.com/gcostanzoweb) ~ team A
 
 
